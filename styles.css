@@ -277,6 +277,7 @@ nav a:hover,
   object-position: center top;
 }
 
+.person-photo-iago,
 .person-photo-frosina,
 .person-photo-stevcho {
   object-position: center 10%;
@@ -382,6 +383,18 @@ nav a:hover,
 }
 .flag-pe { background: linear-gradient(90deg, #d91023 33.33%, #fff 0 66.67%, #d91023 0); }
 .flag-pt { background: linear-gradient(90deg, #006600 40%, #ff0000 0); }
+.flag-mx {
+  background:
+    radial-gradient(circle, #8c6a3a 1.8px, transparent 2px),
+    linear-gradient(90deg, #006847 33.33%, #fff 0 66.67%, #ce1126 0);
+}
+.flag-tr {
+  background:
+    radial-gradient(circle at 12.5px 7px, #fff 1.1px, transparent 1.4px),
+    radial-gradient(circle at 9px 7px, #e30a17 2.8px, transparent 3px),
+    radial-gradient(circle at 8px 7px, #fff 3.5px, transparent 3.7px),
+    #e30a17;
+}
 
 /* Projects reuse the shared card styles and mobile grid breakpoint. */
 .projects-grid {
